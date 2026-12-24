@@ -4,7 +4,7 @@ Picture files for the ROCHEVERSE boards on Pinterest: https://www.pinterest.com/
 
 Each file in `pins/` is one pin. The files are served as they are, at full size, at:
 
-`https://rochastone.github.io/rocheverse-pins/pins/<file name>`
+`https://raw.githubusercontent.com/RochaStone/rocheverse-pins/main/pins/<file name>`
 
 Essays: https://rochastone.substack.com/
 Instagram: https://www.instagram.com/rocheverse/
